@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="az" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İnformatika DİM Hazırlıq — Proqram Təminatı və Windows ƏS</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobil başlıq -->
+    <header class="mobile-header">
+      <button id="menu-toggle" class="icon-btn" aria-label="Menyunu aç">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <div class="mobile-brand">
+        <span class="brand-badge">DİM 11</span>
+        <span class="brand-title">İnformatika</span>
+      </div>
+      <button id="theme-toggle-mobile" class="icon-btn" aria-label="Tema rejimini dəyiş">
+        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </header>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+    <!-- Sol Naviqasiya Paneli -->
+    <aside id="sidebar" class="sidebar" aria-label="Əsas naviqasiya">
+      <div class="sidebar-header">
+        <div class="logo-wrap">
+          <div class="logo-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <div>
+            <div class="logo-title">İnformatika</div>
+            <div class="logo-sub">DİM Abituriyent • 11-ci sinif</div>
+          </div>
+        </div>
+        <button id="sidebar-close" class="icon-btn mobile-only" aria-label="Menyunu bağla">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <!-- JS ilə doldurulur -->
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-progress-card">
+          <div class="sp-row">
+            <span>Ümumi irəliləyiş</span>
+            <strong id="sidebar-progress-pct">0%</strong>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="sidebar-progress-bar" style="width: 0%"></div>
+          </div>
+          <div class="sp-meta" id="sidebar-score-meta">Test nəticəsi: Hələ yoxdur</div>
+        </div>
+        <button id="reset-progress-btn" class="btn-ghost-sm" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+          İrəliləyişi sıfırla
+        </button>
+      </div>
+    </aside>
+
+    <!-- Sağ Əsas Sahə -->
+    <div class="main-wrapper">
+      <!-- Yuxarı İrəliləyiş Paneli -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="breadcrumb" id="topbar-breadcrumb">Əsas səhifə</div>
+          <h1 class="page-heading" id="topbar-title">Proqram Təminatı və Windows ƏS</h1>
+        </div>
+        <div class="topbar-right">
+          <div class="topbar-stat" title="Tamamlanmış mövzular">
+            <span class="stat-label">Mövzular</span>
+            <span class="stat-val" id="topbar-modules-val">0 / 6</span>
+          </div>
+          <div class="topbar-stat" title="DİM Sınaq Testi nəticəsi">
+            <span class="stat-label">Son Test</span>
+            <span class="stat-val" id="topbar-quiz-val">—</span>
+          </div>
+          <div class="topbar-progress-wrap" aria-label="Ümumi tamamlanma">
+            <div class="progress-track sm">
+              <div class="progress-fill" id="topbar-progress-bar" style="width: 0%"></div>
+            </div>
+          </div>
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Gündüz/Gecə rejimi">
+            <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <span class="theme-label" id="theme-label">Gecə rejimi</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Dinamik Məzmun -->
+      <main id="main-content" class="main-content">
+        <!-- JS ilə render olunur -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Skriptlər (file:// uyğunluğu üçün klassik defer) -->
+  <script defer src="js/data.js"></script>
+  <script defer src="js/state.js"></script>
+  <script defer src="js/views/dashboard.js"></script>
+  <script defer src="js/views/software.js"></script>
+  <script defer src="js/views/windows-basics.js"></script>
+  <script defer src="js/views/windows-ui.js"></script>
+  <script defer src="js/views/shortcuts.js"></script>
+  <script defer src="js/views/labs.js"></script>
+  <script defer src="js/views/quiz.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
